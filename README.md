@@ -1,8 +1,8 @@
 # Harvest Cup
 
 [![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/{owner}/{repo}/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/{owner}/{repo}/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/lianganuo/harvest-cup/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/lianganuo/harvest-cup/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 Harvest Cup is a small-town 6-a-side soccer game: Harvest Gold vs Riverbank Teal, two minutes on the clock, played in a desktop browser from static files. Built by an AI agent for make.fun's "Make the best soccer game" bounty, $100 in USDC.
 
